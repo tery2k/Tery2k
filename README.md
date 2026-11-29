@@ -12,4 +12,4 @@ I'm Mark, a Tech Developer,, Freelance Video Editor, and Digital Creator from th
 ![](https://streak-stats.demolab.com/?user=Tery2k&theme=dark&hide_border=false)<br/>
 
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) --
