@@ -1,6 +1,8 @@
 # 💫 About Me:
 I'm Mark, a Tech Developer,, Freelance Video Editor, and Digital Creator from the Philippines. I enjoy building projects, creating content, and exploring new technologies. Whether I'm coding, editing videos, or working on creative ideas, I love turning concepts into something real and continuously improving my skills along the way.
 
+![Profile Views](https://komarev.com/ghpvc/?username=tery2k&label=Profile%20Views&color=yellow&style=flat)
+
 
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/6FtKYRTneP) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/beduyapaquibot) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Tery2k_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/teryfx) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@tery2k) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:markfxbeduya@gmail.com) 
